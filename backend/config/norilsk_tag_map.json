@@ -1,0 +1,43 @@
+{
+    "_instrucciones": "Llenar con los tags reales del DCS. Formato OPC-UA: node_id. Formato Modbus: registro + escala.",
+    "_protocolo": "opcua",
+  
+    "feed_rate_th":              "ns=2;i=XXXX",
+    "water_flow_m3h":            "ns=2;i=XXXX",
+    "mill_speed_rpm":            "ns=2;i=XXXX",
+    "power_draw_kw":             "ns=2;i=XXXX",
+    "bearing_press_kpa":         "ns=2;i=XXXX",
+    "p80_product_um":            "ns=2;i=XXXX",
+    "pulp_density_pct":          "ns=2;i=XXXX",
+  
+    "temp_trunnion_feed_inboard":  "ns=2;i=XXXX",
+    "temp_trunnion_feed_center":   "ns=2;i=XXXX",
+    "temp_trunnion_feed_outboard": "ns=2;i=XXXX",
+    "temp_trunnion_disch_inboard": "ns=2;i=XXXX",
+    "temp_trunnion_disch_center":  "ns=2;i=XXXX",
+    "temp_trunnion_disch_outboard":"ns=2;i=XXXX",
+  
+    "temp_pinion_l_drive":       "ns=2;i=XXXX",
+    "temp_pinion_l_nondrive":    "ns=2;i=XXXX",
+    "temp_pinion_r_drive":       "ns=2;i=XXXX",
+    "temp_pinion_r_nondrive":    "ns=2;i=XXXX",
+  
+    "temp_gear_l_inboard":       "ns=2;i=XXXX",
+    "temp_gear_l_center":        "ns=2;i=XXXX",
+    "temp_gear_r_inboard":       "ns=2;i=XXXX",
+    "temp_gear_r_center":        "ns=2;i=XXXX",
+  
+    "temp_motor_l_drive":        "ns=2;i=XXXX",
+    "temp_motor_l_nondrive":     "ns=2;i=XXXX",
+    "temp_motor_r_drive":        "ns=2;i=XXXX",
+    "temp_motor_r_nondrive":     "ns=2;i=XXXX",
+  
+    "vib_pinion_max_mms":        "ns=2;i=XXXX",
+    "vib_reducer_max_mms":       "ns=2;i=XXXX",
+    "vib_motor_max_mms":         "ns=2;i=XXXX",
+  
+    "oil_flow_trunnion_min_lpm": "ns=2;i=XXXX",
+    "oil_press_trunnion_kpa":    "ns=2;i=XXXX",
+    "oil_flow_pinion_min_lpm":   "ns=2;i=XXXX",
+    "oil_flow_reducer_lpm":      "ns=2;i=XXXX"
+  }

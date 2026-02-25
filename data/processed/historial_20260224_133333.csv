@@ -1,0 +1,5 @@
+feed_rate_th,power_draw_kw,mill_speed_pcs,bearing_press_psi,temp_trunnion_max,temp_pinion_max,temp_gear_max,temp_motor_max,vib_pinion_max_mms,vib_reducer_max_mms,vib_motor_max_mms,timestamp,state,water_flow_m3h,charge_level_pct,pulp_density_pct,p80_product_um,pebble_flow_th,ore_hardness_bwi,energy_kwh_t,fuente
+1527.0,6048.0,7.95,767.0,41.6,54.8,84.6,71.6,1.258,0.903,1.052,2026-02-24T13:33:44Z,3,545.5,30.07,74.32,248.3,127.46,14.52,3.963,opcua
+1527.0,6048.0,7.95,767.0,42.9,56.3,87.4,71.9,1.163,0.892,1.032,2026-02-24T13:33:54Z,3,539.6,30.17,74.19,244.7,128.34,14.54,3.953,opcua
+1527.0,6048.0,7.95,767.0,42.1,54.9,83.9,70.5,1.223,0.819,1.007,2026-02-24T13:34:04Z,3,541.0,30.28,73.97,265.8,122.92,14.55,3.918,opcua
+1527.0,6048.0,7.95,767.0,41.5,54.9,86.8,70.7,1.068,0.896,0.979,2026-02-24T13:34:14Z,3,536.6,30.22,73.92,249.4,124.84,14.57,3.931,opcua

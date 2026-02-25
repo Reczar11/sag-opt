@@ -1,0 +1,2 @@
+temp_trunnion_max,temp_pinion_max,temp_gear_max,temp_motor_max,vib_pinion_max_mms,vib_reducer_max_mms,vib_motor_max_mms,timestamp,state,feed_rate_th,water_flow_m3h,mill_speed_pcs,charge_level_pct,bearing_press_psi,power_draw_kw,pulp_density_pct,p80_product_um,pebble_flow_th,ore_hardness_bwi,energy_kwh_t
+42.3,55.2,84.1,71.5,1.322,0.89,0.932,2026-02-21T04:40:12.448903,2,1525.7,543.5,7.93,29.96,776.7,6022.8,74.18,245.4,121.94,14.52,3.944
